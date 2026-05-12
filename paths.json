@@ -1,19 +1,19 @@
 {
     "mappings": [
-      "/content/citisignal-one-lpb/:/",
-      "/content/citisignal-one-lpb/configuration:/.helix/config.json",
-      "/content/citisignal-one-lpb/metadata:/metadata.json",
-      "/content/citisignal-one-lpb/configs:/configs.json",
-      "/content/citisignal-one-lpb/configs-stage:/configs-stage.json",
-      "/content/citisignal-one-lpb/configs-dev:/configs-dev.json",
-      "/content/citisignal-one-lpb/redirects:/redirects.json",
-      "/content/citisignal-one-lpb/placeholders:/placeholders.json",
-      "/content/citisignal-one-lpb/products/recommended-products:/products/recommended-products.json",
-      "/content/citisignal-one-lpb/enrichment/enrichment:/enrichment/enrichment.json",
-      "/content/dam/citisignal/images/products/:/images/products/"
+      "/content/antaneja/xwlkciti-20260512-111525/:/",
+      "/content/antaneja/xwlkciti-20260512-111525/configuration:/.helix/config.json",
+      "/content/antaneja/xwlkciti-20260512-111525/metadata:/metadata.json",
+      "/content/antaneja/xwlkciti-20260512-111525/configs:/configs.json",
+      "/content/antaneja/xwlkciti-20260512-111525/configs-stage:/configs-stage.json",
+      "/content/antaneja/xwlkciti-20260512-111525/configs-dev:/configs-dev.json",
+      "/content/antaneja/xwlkciti-20260512-111525/redirects:/redirects.json",
+      "/content/antaneja/xwlkciti-20260512-111525/placeholders:/placeholders.json",
+      "/content/antaneja/xwlkciti-20260512-111525/products/recommended-products:/products/recommended-products.json",
+      "/content/antaneja/xwlkciti-20260512-111525/enrichment/enrichment:/enrichment/enrichment.json",
+      "/content/antaneja/xwlkciti-20260512-111525/images/products/:/images/products/"
     ],
     "includes": [
-      "/content/citisignal-one-lpb",
+      "/content/antaneja/xwlkciti-20260512-111525",
       "/content/dam/citisignal/images/products/"
     ]
 }
